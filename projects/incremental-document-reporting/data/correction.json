@@ -1,0 +1,25 @@
+{
+  "issuers": [
+    {
+      "issuer_id": "DEMO-101",
+      "region": "North",
+      "document_counts": [
+        {"report_date": "2026-10-01", "document_type": "ACADEMIC", "document_count": 16, "source_revision": 3}
+      ]
+    },
+    {
+      "issuer_id": "DEMO-102",
+      "region": "South",
+      "document_counts": [
+        {"report_date": "2026-10-01", "document_type": "ACADEMIC", "document_count": 6, "source_revision": 1}
+      ]
+    },
+    {
+      "issuer_id": "DEMO-103",
+      "region": "North",
+      "document_counts": [
+        {"report_date": "2026-10-01", "document_type": "ACADEMIC", "document_count": 11, "source_revision": 1}
+      ]
+    }
+  ]
+}
